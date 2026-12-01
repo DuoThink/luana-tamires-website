@@ -22,3 +22,28 @@ footer [data-framer-name="Footer List"]:has(a[href*="404"]),
 /* Marca preta nas variantes claras, inclusive durante a rolagem. */
 :is(footer.framer-HBCgD,nav:is(.framer-v-1giygux,.framer-v-kh1xye,.framer-v-jpt24k,.framer-v-1n56ry4,.framer-v-4onqp2,.framer-v-oon8ak,.framer-v-1adqsn5,.framer-v-5mpfwl,.framer-v-1hb76rz,.framer-v-1k4qw7x)) :is([data-framer-name="Logo"],div[class$="-container"]):has(img[src="/marca/luana.svg"]){mix-blend-mode:normal!important}
 :is(footer.framer-HBCgD,nav:is(.framer-v-1giygux,.framer-v-kh1xye,.framer-v-jpt24k,.framer-v-1n56ry4,.framer-v-4onqp2,.framer-v-oon8ak,.framer-v-1adqsn5,.framer-v-5mpfwl,.framer-v-1hb76rz,.framer-v-1k4qw7x)) img[src="/marca/luana.svg"]{filter:brightness(0)!important;mix-blend-mode:normal!important}
+
+/* Menu em marrom cafe quente */
+nav.framer-o54m6:is([data-framer-name*="Scroll"],[data-framer-name^="Secondary"]) .framer-text { color:#f5ead9!important; --framer-text-color:#f5ead9!important; }
+nav.framer-o54m6:is([data-framer-name*="Scroll"],[data-framer-name^="Secondary"]) [data-framer-name="Line Block"] > div { background-color:#f5ead9!important; }
+nav.framer-o54m6:is([data-framer-name*="Scroll"],[data-framer-name^="Secondary"]) [data-framer-name="Dot"] { background-color:#c6a16a!important; }
+nav.framer-o54m6:is([data-framer-name*="Scroll"],[data-framer-name^="Secondary"]) :is([data-framer-name="Logo"], [data-framer-name="Navbar"] > div, div[class$="-container"]):has(img[src="/marca/luana.svg"]) { mix-blend-mode:normal!important; }
+nav.framer-o54m6:is([data-framer-name*="Scroll"],[data-framer-name^="Secondary"]) img { filter:brightness(0) saturate(100%) invert(94%) sepia(12%) saturate(377%) hue-rotate(344deg) brightness(101%) contrast(92%)!important; mix-blend-mode:normal!important; }
+
+/* Transparencia do menu */
+nav.framer-o54m6:is([data-framer-name*="Scroll"],[data-framer-name^="Secondary"]) { -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px); }
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  nav.framer-o54m6:is([data-framer-name*="Scroll"],[data-framer-name^="Secondary"]) { background-color:rgba(71,43,20,.95)!important; }
+}
+
+/* O fundo dos servicos desliza por transform, sem deslocamento de layout. */
+[data-framer-name="Service Section"] .framer-1colsoz { top:0!important; bottom:auto!important; }
+
+/* Cartao de servicos ampliado */
+@media (min-width:1200px) {
+  [data-framer-name="Service Section"] .framer-UnOIr .framer-1lshueh { max-width:1340px; }
+  [data-framer-name="Service Section"] .framer-UnOIr .framer-15jvvyi { padding:36px; }
+}
+
+/* Espacamento dos botoes da primeira secao */
+[data-framer-name="Hero Section"] .framer-65848h { gap:18px; }
